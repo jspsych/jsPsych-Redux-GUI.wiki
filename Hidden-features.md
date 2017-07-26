@@ -1,7 +1,8 @@
 Welcome to the jsPsych-Redux-GUI wiki!
 
 Hidden features:
-1 Insert media:
+
+1. Insert media:
 To insert media, other than using media manager, one can type <path>{filename}</path>.
 For example, `<img src='<path>blue.png</path>'></img>` will show an image file on page.
 
